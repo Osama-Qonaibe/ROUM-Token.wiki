@@ -28,10 +28,6 @@ ROUM (Rumeida Heritage) is a BEP-20 token on Binance Smart Chain, honoring the h
 
 ### Token Burns
 - [[Burn Events Timeline]] - Complete burn history
-- [[First Burn Report]] - Initial token burn
-- [[Second Burn Report]] - Follow-up burn
-- [[Third Burn Report]] - Third burn event
-- [[Complete Burn Report]] - Final comprehensive report
 
 ### Developer Resources
 - [[Deployment Guide]] - How to deploy
